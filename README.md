@@ -14,6 +14,18 @@ I enjoy exploring new technologies, learning continuously, and leveraging my ski
 
 ---
 
+## ⚠️ Important Notice About My Previous GitHub Account
+
+I previously used the GitHub account elfarissio15.
+Unfortunately, I permanently lost access to that account due to a Two-Factor Authentication (2FA) issue.
+
+Some repositories (including private projects) were linked to that account and are no longer accessible.
+
+This is now my official and active GitHub account.
+If you see contributions or references to elfarissio15, please note that it was my former account.
+
+If needed, feel free to contact me for verification.
+
 ## 🛠️ Languages and Tools
 
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
